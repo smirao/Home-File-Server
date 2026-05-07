@@ -1,0 +1,21 @@
+[build-system]
+requires = ["uv_build >= 0.11.7, <0.12.0"]
+build-backend = "uv_build"
+
+[project]
+name = "home-file-server"
+description = ""
+version = "2026.05.06"
+dynamic = ["version"]
+dependencies = [
+  "flask",
+]
+requires-python = ">= 3.12"
+authors = [
+  {name = "Silverio Mirao", email = "silverio.a.mirao@uwm.edu"},
+]
+maintainers = [
+  {name = "Silverio Mirao", email = "silverio.a.mirao@uwm.edu"},
+]
+readme = "README.md"
+

@@ -1,0 +1,13 @@
+<!doctype html>
+<title>{% block title %}{% endblock %} </title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<section class="content">
+  <header>
+    {% block header %}{% endblock %}
+  </header>
+  <form></form>
+  <form method="post" action="/auth/logout">
+    <input name="logout" value="Logout" id="logout" type="submit">
+  </form>
+  {% block content %}{% endblock %}
+</section>
